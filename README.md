@@ -147,7 +147,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 ```
 
 
->>>>>>> 6bf836f (Abiram)
+
 
 
 
@@ -155,8 +155,8 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
 <<<<<<< HEAD
 =======
-<img src="123.png">
->>>>>>> 6bf836f (Abiram)
+<img width="1072" height="416" alt="image" src="https://github.com/user-attachments/assets/f42675ba-6c3e-4d1d-94da-1d5eab5c80de" />
+
 
 
 ## RESULT
