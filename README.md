@@ -155,7 +155,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
 <<<<<<< HEAD
 =======
-<img width="1072" height="416" alt="image" src="https://github.com/user-attachments/assets/f42675ba-6c3e-4d1d-94da-1d5eab5c80de" />
+<img width="2012" height="781" alt="image" src="https://github.com/user-attachments/assets/eb1a2bc7-87ee-423d-9e2b-6443d29215df" />
 
 
 
